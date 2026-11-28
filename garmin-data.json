@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "hrv": {
-    "value": 52,
+    "value": 59,
     "status": "BALANCED",
-    "weekly_avg": 54
+    "weekly_avg": 56
   },
   "sleep": {
-    "score": 82,
-    "duration_h": 8.2
+    "score": 83,
+    "duration_h": 8.1
   },
-  "body_battery": 53,
+  "body_battery": 61,
   "readiness": {
-    "score": 98,
+    "score": 100,
     "level": "PRIME"
   },
-  "synced_at": "2026-11-27"
+  "synced_at": "2026-11-28"
 }
