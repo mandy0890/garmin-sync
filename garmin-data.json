@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "hrv": {
-    "value": 48,
+    "value": 46,
     "status": "BALANCED",
-    "weekly_avg": 54
+    "weekly_avg": 53
   },
   "sleep": {
     "score": null,
     "duration_h": null
   },
-  "body_battery": null,
+  "body_battery": 25,
   "readiness": null,
-  "synced_at": "2026-12-02"
+  "synced_at": "2026-12-03"
 }
