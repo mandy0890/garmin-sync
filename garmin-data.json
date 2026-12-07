@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "hrv": {
-    "value": 50,
+    "value": 42,
     "status": "UNBALANCED",
-    "weekly_avg": 48
+    "weekly_avg": 46
   },
   "sleep": {
-    "score": 56,
-    "duration_h": 4.8
+    "score": 76,
+    "duration_h": 6.7
   },
-  "body_battery": 35,
+  "body_battery": 23,
   "readiness": {
-    "score": 1,
+    "score": 4,
     "level": "POOR"
   },
-  "synced_at": "2026-12-06"
+  "synced_at": "2026-12-07"
 }
