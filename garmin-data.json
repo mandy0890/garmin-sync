@@ -1,15 +1,18 @@
 {
   "date": "2026-12-16",
   "hrv": {
-    "value": 46,
-    "status": "UNBALANCED",
-    "weekly_avg": 46
+    "value": 36,
+    "status": "LOW",
+    "weekly_avg": 45
   },
   "sleep": {
-    "score": null,
-    "duration_h": null
+    "score": 81,
+    "duration_h": 7.9
   },
-  "body_battery": 29,
-  "readiness": null,
+  "body_battery": 35,
+  "readiness": {
+    "score": 63,
+    "level": "MODERATE"
+  },
   "synced_at": "2026-12-16"
 }
